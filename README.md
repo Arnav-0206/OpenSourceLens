@@ -10,6 +10,28 @@ Instead of repeating surface-level GitHub counters (stars, forks, raw totals), O
 
 ---
 
+## Academic Conference Paper (IEEE)
+
+> **Paper Title:** *Beyond Vanity Metrics: An Empirical Study of Statistical Integrity, Cross-Repository NLP Generalization, and Resolution Predictability in Open-Source Software Ecosystems*  
+> **Authors:** **Arnav Gupta**, **Shaurya Rastogi** (*Bennett University, Greater Noida, India*)  
+> **Contact Email:** `arnav.guptaa2020@gmail.com`  
+> **Preprint / Publication PDF:** [`conference-paper/OpenSourceLens_Conference_Paper.pdf`](conference-paper/OpenSourceLens_Conference_Paper.pdf) (or [`conference-paper/main.pdf`](conference-paper/main.pdf))  
+> **Complete Package:** [`conference-paper/`](conference-paper/) — Includes IEEE 2-column LaTeX source ([`main.tex`](conference-paper/main.tex)), verified BibTeX citations ([`references.bib`](conference-paper/references.bib)), and reproducible figure scripts ([`generate_figures.py`](conference-paper/generate_figures.py)).
+
+### Abstract & Empirical Contributions
+
+Modern software infrastructure depends heavily on open-source software (OSS) ecosystems hosted on collaborative forges such as GitHub. Yet developers, maintainers, and institutional evaluators still rely overwhelmingly on surface-level vanity metrics—stars, forks, and raw open-issue totals—that obscure true engineering velocity, review bottlenecks, and contributor concentration risks.
+
+This research paper presents an empirical investigation of OSS telemetry and issue intelligence grounded in a reproducible, rate-budgeted analytical framework across a 4-ecosystem benchmark corpus ($N=2{,}328$ issues across `microsoft/vscode`, `pytorch/pytorch`, `kubernetes/kubernetes`, `huggingface/transformers`) and three live unseen repositories (`RocketChat/Rocket.Chat`, `pallets/click`, `git/git`):
+
+1. **Model Paradigm & Truncation Dynamics (RQ1):** A compact $0.94$\,MB Platt-calibrated TF-IDF LinearSVC pipeline achieves **$81.56\%$ accuracy** ($0.8213$ Macro-F1, $1.54$\,ms/sample), outperforming a $66.37$M-parameter fine-tuned DistilBERT encoder ($75.32\%$ accuracy, $64.86$\,ms/sample); error diagnostics reveal that $256$-token truncation degrades DistilBERT from $82.65\%$ on short reports down to $68.75\%$ on verbose logs.
+2. **Cross-Repository Transfer & Abstention (RQ2):** Strict Leave-One-Repo-Out (LORO) validation exposes severe cross-project domain shift ($29.92\%$ raw mean accuracy), which confidence- and entropy-calibrated abstention elevates to **$52.86\%$ mean confident accuracy** (up to **$69.74\%$** on `vscode`).
+3. **Dense Semantic Duplicate Retrieval (RQ3):** Compact $384$-dimensional dense embeddings (`all-MiniLM-L6-v2`) outperform lexical TF-IDF on duplicate/related retrieval ($N=120$ queries; **MRR $0.6850$** vs. $0.6361$; **Hit@1 $64.17\%$** vs. $56.67\%$), achieving **$100.0\%$ noise rejection** and $92.88\%$ label concordance at cosine $\ge 0.70$.
+4. **Resolution-Time Econometric Feasibility (RQ4):** Multivariate econometric analysis proves repository governance accounts for **$71.11\%$ of explainable variance** in log-resolution hours, causing within-repository regression $R^2$ to collapse to $[-0.041, +0.181]$ and proving that non-parametric Kaplan–Meier survival modeling (and coarse advisory velocity tiers, $88.11\%$ adjacent $\pm 1$-tier accuracy) must replace exact-hour forecasts.
+5. **Statistical Integrity & Live Unseen Telemetry (RQ5):** Strict non-zero coercion and explicit confidence penalties transparently capture divergent workflows (such as Git's mailing-list governance) without polluting metrics.
+
+---
+
 ## What OpenSourceLens Helps You Understand
 
 - **If you want to contribute:** *How quickly do human maintainers actually respond to pull requests? Which issues stay open for months versus closing within days? Have other contributors already filed duplicate or closely related issues?*

@@ -2,7 +2,7 @@
 verified evaluation artifacts in OpenSourceLens.
 
 Outputs both vector PDF (for LaTeX/Overleaf) and 300-DPI PNG (for visual QA)
-into paper/figures/.
+into conference-paper/figures/.
 """
 
 from __future__ import annotations
