@@ -19,7 +19,7 @@ Instead of repeating surface-level GitHub counters (stars, forks, raw totals), O
 
 ### Abstract & Empirical Contributions
 
-Modern software infrastructure depends heavily on open-source software (OSS) ecosystems hosted on collaborative forges such as GitHub. Yet developers, maintainers, and institutional evaluators still rely overwhelmingly on surface-level vanity metrics—stars, forks, and raw open-issue totals—that obscure true engineering velocity, review bottlenecks, and contributor concentration risks.
+Modern software infrastructure depends heavily on open-source software (OSS) ecosystems hosted on collaborative forges such as GitHub. Yet developers, maintainers, and institutional evaluators still rely overwhelmingly on surface-level vanity metrics, such as stars, forks, and raw open-issue totals, which obscure true engineering velocity, review bottlenecks, and contributor concentration risks.
 
 This research paper presents an empirical investigation of OSS telemetry and issue intelligence grounded in a reproducible, rate-budgeted analytical framework across a 4-ecosystem benchmark corpus ($N=2{,}328$ issues across `microsoft/vscode`, `pytorch/pytorch`, `kubernetes/kubernetes`, `huggingface/transformers`) and three live unseen repositories (`RocketChat/Rocket.Chat`, `pallets/click`, `git/git`):
 
