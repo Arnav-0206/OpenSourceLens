@@ -15,8 +15,7 @@ Instead of repeating surface-level GitHub counters (stars, forks, raw totals), O
 > **Paper Title:** *Beyond Vanity Metrics: An Empirical Study of Statistical Integrity, Cross-Repository NLP Generalization, and Resolution Predictability in Open-Source Software Ecosystems*  
 > **Authors:** **Arnav Gupta**, **Shaurya Rastogi** (*Bennett University, Greater Noida, India*)  
 > **Contact Email:** `arnav.guptaa2020@gmail.com`  
-> **Preprint / Publication PDF:** [`conference-paper/OpenSourceLens_Conference_Paper.pdf`](conference-paper/OpenSourceLens_Conference_Paper.pdf) (or [`conference-paper/main.pdf`](conference-paper/main.pdf))  
-> **Complete Package:** [`conference-paper/`](conference-paper/) — Includes IEEE 2-column LaTeX source ([`main.tex`](conference-paper/main.tex)), verified BibTeX citations ([`references.bib`](conference-paper/references.bib)), and reproducible figure scripts ([`generate_figures.py`](conference-paper/generate_figures.py)).
+> **Publication Paper PDF:** [`conference-paper/OpenSourceLens_Conference_Paper.pdf`](conference-paper/OpenSourceLens_Conference_Paper.pdf)
 
 ### Abstract & Empirical Contributions
 
